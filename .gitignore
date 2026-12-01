@@ -1,0 +1,11 @@
+# Dependencies
+node_modules/
+
+# Production build
+dist/
+tsconfig.tsbuildinfo
+
+# Local environment & logs
+*.local
+.DS_Store
+npm-debug.log*

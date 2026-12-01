@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --myst-ivory: #f5f1e8;
+    --myst-stone: #eae4d7;
+    --myst-concrete: #dfd9cc;
+    --myst-olive: #3e4f39;
+    --myst-sage: #6c7f64;
+    --myst-sage-mist: #8fa087;
+    --myst-obsidian: #191c17;
+    --myst-charcoal: #262b23;
+    --myst-blush: #c78f7c;
+    --myst-amber: #c59b5f;
+    --myst-ink: #1b1e19;
+    --myst-muted: #596055;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: var(--myst-ivory);
+    color: var(--myst-ink);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-display {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+  }
+}
+
+/* Subtle editorial fade-in for page sections */
+@keyframes mystFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.myst-reveal {
+  animation: mystFadeUp 0.65s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Architectural hairline utility */
+.myst-hairline {
+  border-color: rgba(27, 30, 25, 0.12);
+}
+
+.myst-hairline-light {
+  border-color: rgba(245, 241, 232, 0.16);
+}
